@@ -1,5 +1,18 @@
 之前玩image-2的api发现没地方用，用POSTMAN又麻烦，就搞了一个GUI，直接用的本身的github本身的图床，除了没有隐私其他没毛，然后加了一个镜头调度的控制，比较方便
 
+要准备：
+
+1.api key：我这里默认是智创 api https://api.wuyinkeji.com/doc/53
+
+2.github的token，支持repo就行 可以参考 [https://blog.csdn.net/u014303349/article/details/133833184](https://zhuanlan.zhihu.com/p/501872439)
+
+3.一个用来放的图片仓库
+
+## 🚀 快速开始
+直接下载安装 releases 即可
+
+
+
 # GPT-Image Studio
 
 GPT-Image Studio 是一款基于 Electron 开发的企业级 API 图片生成桌面客户端。它旨在为创作者提供一个高效、直观的界面，用于通过 GPT-Image-2 等 API 生成高质量图片，并集成了强大的镜头控制、模板管理及 GitHub 图床同步功能。
@@ -20,7 +33,6 @@ GPT-Image Studio 是一款基于 Electron 开发的企业级 API 图片生成桌
 - **部署发布**: GitHub Actions & Electron-Builder
 - **API 通讯**: Octokit (GitHub API), Fetch
 
-## 🚀 快速开始
 
 ### 1. 克隆仓库
 ```bash
