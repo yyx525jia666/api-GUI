@@ -1,5 +1,7 @@
 之前玩image-2的api发现没地方用，用POSTMAN又麻烦，就搞了一个GUI，直接用的本身的github本身的图床，除了没有隐私其他没毛，然后加了一个镜头调度的控制，比较方便
 
+经过测试发现全是bug，随缘吧(⊙o⊙)…
+
 要准备：
 
 1.api key：我这里默认是智创 api https://api.wuyinkeji.com/doc/53
